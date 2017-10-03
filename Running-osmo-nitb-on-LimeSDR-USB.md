@@ -3,9 +3,11 @@ Table of Contents
 
   * [Introduction](#introduction)
   * [Prerequisites](#prerequisites)
+    * [USB 3.0 Connection to LimeSDR-USB](#usb-3.0-connection-to-limesdr-usb)
+    * [No Usage of Lime Snaps](#no-usage-of-lime-snaps)
+    * [VirtualBox USB 3.0 Support](#virtualbox-usb-3.0-support)
   * [Installation](#installation)
     * [Common Packages](#common-packages)
-    * [No Usage of Lime Snaps](#no-usage-of-lime-snaps)
 
 # Introduction
 
@@ -23,7 +25,7 @@ I have tested the setup via the USB 3.0 connection to LimeSDR-USB. Cannot confir
 
 Please DO NOT use Lime Snap packages - it will lead to version mismatches and general issues. Only use the packages described in this wiki page. Please run the procedures in this wiki page on a clean system (no other Lime/UHD/Soapy/GNURadio/Osmocom stuff has been installed).
 
-## VirtualBox USB 3.0 Support (applicable only if running in a VM)
+## VirtualBox USB 3.0 Support
 
 If you plan to run the setup in a VirtualBox machine (as I did), please install the **VirtualBox Extension Pack** on your host as described here:
 https://www.virtualbox.org/wiki/Downloads
