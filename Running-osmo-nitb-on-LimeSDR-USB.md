@@ -32,7 +32,11 @@ Please install the following packages:
 MyriadRF provide a repository with latest version of drivers tools and apps for LimeSDR. To enable this repository (Ubuntu PPA), please execute the following steps (also described in https://wiki.myriadrf.org/Packaging):
 
 `sudo add-apt-repository -y ppa:bladerf/bladerf`
+
 `sudo add-apt-repository -y ppa:ettusresearch/uhd`
+
 `sudo add-apt-repository -y ppa:myriadrf/drivers`
+
 `sudo add-apt-repository -y ppa:myriadrf/gnuradio`
+
 `sudo apt-get update`
