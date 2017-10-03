@@ -2,6 +2,8 @@
 
 This wiki page describes what I did to run **osmo-nitb (Osmocom Network in the Box)** on a **LimeSDR-USB** board. I used Xubuntu 17.04 running inside a VirtualBox VM. The host box is Xubuntu 16.04 LTS. The setup can be replicated on a host machine.
 
+The **osmo-nitb** project's page is located here: https://osmocom.org/projects/osmonitb/wiki/OsmoNITB
+
 # Prerequisites
 
 ## USB 3.0 Connection to LimeSDR-USB
@@ -59,3 +61,19 @@ Run it:
 `LimeSuiteGUI`
 
 Then, click on `Options -> Connection` and select your LimeSDR. When the connection has been established, click on `Modules -> Programming -> Program` and let the process finish.
+
+## Installing UHD and Soapy Libraries, Drivers and Tools
+
+UHD and Soapy are described as follows by Ubuntu's package descriptions:
+
+`SoapySDR is a library providing a common interface to SDR (software
+ defined radio) hardware. Support for different hardware is added through
+ external modules.`
+
+`Both SoapySDR and the Universal Hardware Driver by Ettus Research projects
+ provide libraries to access various software defined radio hardware through a
+ common interface.`
+
+Therefore, SoapySDR will allow us to access LimeSDR through the Soapy API. In order for LimeSDR to act also as an UHD device, we will install an UHD module that will make our SoapySDR device act as an UHD device.
+
+The resulting stack is also described briefly here: http://osmocom.org/projects/osmotrx/wiki/LimeSDR
