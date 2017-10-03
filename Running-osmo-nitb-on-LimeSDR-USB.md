@@ -166,4 +166,11 @@ sudo su
 echo "deb http://download.opensuse.org/repositories/network:/osmocom:/nightly/xUbuntu_17.04/ ./" > /etc/apt/sources.list.d/osmocom-nightly.list
 exit
 sudo apt-get update
+
+sudo apt-get install osmocom-nitb osmo-bts-trx
 ```
+
+We are installing two Osmocom packages:
+
+ * osmocom-nitb - the "network-in-the-box" packages - contains a full GSM core network (MSC, HLR, SMSC, etc.)
+ * osmo-bts-trx - Base Station Controller (BSC) that works with the TRX (the SW that acts as a modem using the LimeSDR)
