@@ -40,15 +40,13 @@ In order to be able to access the LimeSDR-USB over USB without root privileges, 
 
 MyriadRF provide a repository with latest version of drivers tools and apps for LimeSDR. To enable this repository (Ubuntu PPA), please execute the following steps (also described in https://wiki.myriadrf.org/Packaging):
 
-`sudo add-apt-repository -y ppa:bladerf/bladerf`
-
-`sudo add-apt-repository -y ppa:ettusresearch/uhd`
-
-`sudo add-apt-repository -y ppa:myriadrf/drivers`
-
-`sudo add-apt-repository -y ppa:myriadrf/gnuradio`
-
-`sudo apt-get update`
+```
+sudo add-apt-repository -y ppa:bladerf/bladerf
+sudo add-apt-repository -y ppa:ettusresearch/uhd
+sudo add-apt-repository -y ppa:myriadrf/drivers
+sudo add-apt-repository -y ppa:myriadrf/gnuradio
+sudo apt-get update
+```
 
 ## Updating to Latest LimeSDR Firmware
 
@@ -66,13 +64,17 @@ Then, click on `Options -> Connection` and select your LimeSDR. When the connect
 
 UHD and Soapy are described as follows by Ubuntu's package descriptions:
 
-`SoapySDR is a library providing a common interface to SDR (software
- defined radio) hardware. Support for different hardware is added through
- external modules.`
+```
+SoapySDR is a library providing a common interface to SDR (software
+defined radio) hardware. Support for different hardware is added through
+external modules.
+```
 
-`Both SoapySDR and the Universal Hardware Driver by Ettus Research projects
- provide libraries to access various software defined radio hardware through a
- common interface.`
+```
+Both SoapySDR and the Universal Hardware Driver by Ettus Research projects
+provide libraries to access various software defined radio hardware through a
+common interface.
+```
 
 Therefore, SoapySDR will allow us to access LimeSDR through the Soapy API. In order for LimeSDR to act also as an UHD device, we will install an UHD module that will make our SoapySDR device act as an UHD device.
 
@@ -88,11 +90,13 @@ To verify that it works as expected, please execute:
 
 `SoapySDRUtil --find` - you should see something like the below if your SoapySDR installation works correctly:
 
-`Found device 0
+```
+Found device 0
   addr = 1d50:6108
   driver = lime
   label = LimeSDR-USB [USB 3.0] 9060B00472038
   media = USB 3.0
   module = STREAM
   name = LimeSDR-USB
-  serial = 0009060B00472038`
+  serial = 0009060B00472038
+```
