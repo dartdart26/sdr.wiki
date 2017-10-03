@@ -76,4 +76,23 @@ UHD and Soapy are described as follows by Ubuntu's package descriptions:
 
 Therefore, SoapySDR will allow us to access LimeSDR through the Soapy API. In order for LimeSDR to act also as an UHD device, we will install an UHD module that will make our SoapySDR device act as an UHD device.
 
-The resulting stack is also described briefly here: http://osmocom.org/projects/osmotrx/wiki/LimeSDR
+The resulting stack is also briefly described here: http://osmocom.org/projects/osmotrx/wiki/LimeSDR
+
+Begin by installing the following packages:
+
+`sudo apt-get install soapysdr soapysdr-module-lms7`
+`sudo apt-get install uhd-soapysdr`
+`sudo apt-get install uhd-host` (for the uhd_find_devices tool)
+
+To verify that it works as expected, please execute:
+
+`SoapySDRUtil --find` - you should see something like the below if your SoapySDR installation works correctly:
+
+`Found device 0
+  addr = 1d50:6108
+  driver = lime
+  label = LimeSDR-USB [USB 3.0] 9060B00472038
+  media = USB 3.0
+  module = STREAM
+  name = LimeSDR-USB
+  serial = 0009060B00472038`
