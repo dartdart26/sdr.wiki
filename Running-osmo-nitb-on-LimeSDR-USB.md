@@ -3,6 +3,7 @@ Table of Contents
 
   * [Introduction](#introduction)
   * [Prerequisites](#prerequisites)
+    * [Linux Users](#linux-users)
     * [USB 3.0 Connection to LimeSDR-USB](#usb-30-connection-to-limesdr-usb)
     * [No Usage of Lime Snaps](#no-usage-of-lime-snaps)
     * [VirtualBox USB 3.0 Support](#virtualbox-usb-30-support)
@@ -12,6 +13,7 @@ Table of Contents
     * [MyriadRF PPA](#myriadrf-ppa)
     * [Updating to Latest LimeSDR Firmware](#updating-to-latest-limesdr-firmware)
     * [Installing UHD and Soapy Libraries](#installing-uhd-and-soapy-libraries)
+    * [Installing osmo-nitb](#installing-osmo-nitb)
 
 # Introduction
 
@@ -20,6 +22,10 @@ This wiki page describes what I did to run **osmo-nitb (Osmocom Network in the B
 The **osmo-nitb** project's page is located here: https://osmocom.org/projects/osmonitb/wiki/OsmoNITB
 
 # Prerequisites
+
+## Linux Users
+
+The procedures are executed via a non-root user. If root privileges are required, `sudo` is used.
 
 ## USB 3.0 Connection to LimeSDR-USB
 
@@ -139,4 +145,25 @@ Device Address:
     name: LimeSDR-USB
     serial: 0009060B00472038
     type: soapy
+```
+
+## Installing osmo-nitb
+
+The osmo-nitb software can be installed from the nightly Ubuntu 17.04 builds. 
+
+References:
+https://osmocom.org/projects/cellular-infrastructure/wiki/Nightly_Builds
+https://download.opensuse.org/repositories/network:/osmocom:/nightly/xUbuntu_17.04/
+
+To add the Osmocom repository, please execute the following steps:
+
+```
+wget --https-only https://download.opensuse.org/repositories/network:/osmocom:/nightly/xUbuntu_17.04/Release.key
+sha256sum Release.key
+# verify the SHA256 sum with the one on https://osmocom.org/projects/cellular-infrastructure/wiki/Nightly_Builds
+sudo apt-key add Release.key
+sudo su
+echo "deb http://download.opensuse.org/repositories/network:/osmocom:/nightly/xUbuntu_17.04/ ./" > /etc/apt/sources.list.d/osmocom-nightly.list
+exit
+sudo apt-get update
 ```
