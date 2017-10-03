@@ -27,6 +27,13 @@ Please install the following packages:
 
 `sudo apt-get install git g++ gcc make`
 
+## USB rules for udev
+
+In order to be able to access the LimeSDR-USB over USB without root privileges, please install the following package and then restart the system:
+
+`sudo apt-get install limesuite-udev`
+`sudo reboot`
+
 ## MyriadRF PPA
 
 MyriadRF provide a repository with latest version of drivers tools and apps for LimeSDR. To enable this repository (Ubuntu PPA), please execute the following steps (also described in https://wiki.myriadrf.org/Packaging):
