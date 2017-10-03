@@ -51,4 +51,4 @@ Run it:
 
 `LimeSuiteGUI`
 
-Then, click on Options -> Connection and select your LimeSDR. When the connection has been established, click on `Modules -> Programming -> Program` and let the process finish.
+Then, click on `Options -> Connection` and select your LimeSDR. When the connection has been established, click on `Modules -> Programming -> Program` and let the process finish.
