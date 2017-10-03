@@ -3,9 +3,9 @@ Table of Contents
 
   * [Introduction](#introduction)
   * [Prerequisites](#prerequisites)
-    * [USB 3.0 Connection to LimeSDR-USB](#usb-3.0-connection-to-limesdr-usb)
+    * [USB 3.0 Connection to LimeSDR-USB](#usb-30-connection-to-limesdr-usb)
     * [No Usage of Lime Snaps](#no-usage-of-lime-snaps)
-    * [VirtualBox USB 3.0 Support](#virtualbox-usb-3.0-support)
+    * [VirtualBox USB 3.0 Support](#virtualbox-usb-30-support)
   * [Installation](#installation)
     * [Common Packages](#common-packages)
 
