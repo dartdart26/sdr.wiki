@@ -40,3 +40,15 @@ MyriadRF provide a repository with latest version of drivers tools and apps for 
 `sudo add-apt-repository -y ppa:myriadrf/gnuradio`
 
 `sudo apt-get update`
+
+## Updating to Latest LimeSDR Firmware
+
+In order for the setup to work correctly and have a version match between the tools/libraries/drivers and the firmware on the LimeSDR, please update the firmware by installing **LimeSuiteGUI**:
+
+`sudo apt-get install limesuite`
+
+Run it:
+
+`LimeSuiteGUI`
+
+Then, click on Options -> Connection and select your LimeSDR. When the connection has been established, click on `Modules -> Programming -> Program` and let the process finish.
