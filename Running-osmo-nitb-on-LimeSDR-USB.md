@@ -4,7 +4,29 @@ This wiki page describes what I did to run **osmo-nitb (Osmocom Network in the B
 
 # Prerequisites
 
+## USB 3.0 Connection to LimeSDR-USB
+
+I have tested the setup via the USB 3.0 connection to LimeSDR-USB. Cannot confirm if it works with USB 2.0 .
+
+## No Usage of Lime Snaps
+
+Please DO NOT use Lime Snap packages - it will lead to version mismatches and general issues. Only use the packages described in this wiki page. Please run the procedures in this wiki page on a clean system (no other Lime/UHD/Soapy/GNURadio/Osmocom stuff has been installed).
+
 ## VirtualBox USB 3.0 Support (applicable only if running in a VM)
 
 If you plan to run the setup in a VirtualBox machine (as I did), please install the **VirtualBox Extension Pack** on your host as described here:
 https://www.virtualbox.org/wiki/Downloads
+
+# Installation
+
+The following paragraphs describe the steps needed on the machine that's going to run osmo-nitb (host or VM). If you are running in a VM, please execute the steps in the VM and not on the host.
+
+## Common Packages
+
+Please install the following packages:
+
+`sudo apt-get install git g++ gcc make`
+
+## MyriadRF PPA
+
+MyriadRF provide a repository with their 
