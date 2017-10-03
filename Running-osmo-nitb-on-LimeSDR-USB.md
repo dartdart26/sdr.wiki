@@ -8,6 +8,8 @@ Table of Contents
     * [VirtualBox USB 3.0 Support](#virtualbox-usb-30-support)
   * [Installation](#installation)
     * [Common Packages](#common-packages)
+    * [USB rules for udev](#usb-rules-for-udev)
+    * [MyriadRF PPA](#myriadrf-ppa)
 
 # Introduction
 
