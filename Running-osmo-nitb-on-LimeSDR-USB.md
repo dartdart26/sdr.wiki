@@ -82,9 +82,11 @@ The resulting stack is also briefly described here: http://osmocom.org/projects/
 
 Begin by installing the following packages:
 
-`sudo apt-get install soapysdr soapysdr-module-lms7`
-`sudo apt-get install uhd-soapysdr`
-`sudo apt-get install uhd-host` (for the uhd_find_devices tool)
+```
+sudo apt-get install soapysdr soapysdr-module-lms7
+sudo apt-get install uhd-soapysdr
+sudo apt-get install uhd-host # for the uhd_find_devices tool
+```
 
 To verify that it works as expected, please execute:
 
