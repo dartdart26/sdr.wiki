@@ -1,3 +1,12 @@
+Table of Contents
+=================
+
+  * [Introduction](#introduction)
+  * [Prerequisites](#prerequisites)
+  * [Installation](#installation)
+    * [Common Packages](#common-packages)
+    * [No Usage of Lime Snaps](#no-usage-of-lime-snaps)
+
 # Introduction
 
 This wiki page describes what I did to run **osmo-nitb (Osmocom Network in the Box)** on a **LimeSDR-USB** board. I used Xubuntu 17.04 running inside a VirtualBox VM. The host box is Xubuntu 16.04 LTS. The setup can be replicated on a host machine.
