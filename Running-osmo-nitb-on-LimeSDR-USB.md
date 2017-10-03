@@ -102,3 +102,26 @@ Found device 0
   name = LimeSDR-USB
   serial = 0009060B00472038
 ```
+
+To verify that your LimeSDR-USB is recognized as an UHD device, please execute:
+
+`uhd_find_devices`
+
+You should expect an output similar to:
+
+```
+linux; GNU C++ version 6.3.0 20170406; Boost_106200; UHD_003.010.002.000-release
+
+--------------------------------------------------
+-- UHD Device 0
+--------------------------------------------------
+Device Address:
+    addr: 1d50:6108
+    driver: lime
+    label: LimeSDR-USB [USB 3.0] 9060B00472038
+    media: USB 3.0
+    module: STREAM
+    name: LimeSDR-USB
+    serial: 0009060B00472038
+    type: soapy
+```
