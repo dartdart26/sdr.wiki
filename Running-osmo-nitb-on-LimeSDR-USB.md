@@ -10,6 +10,8 @@ Table of Contents
     * [Common Packages](#common-packages)
     * [USB rules for udev](#usb-rules-for-udev)
     * [MyriadRF PPA](#myriadrf-ppa)
+    * [Updating to Latest LimeSDR Firmware](#updating-to-latest-limesdr-firmware)
+    * [Installing UHD and Soapy Libraries](#installing-uhd-and-soapy-libraries)
 
 # Introduction
 
@@ -73,7 +75,7 @@ Run it:
 
 Then, click on `Options -> Connection` and select your LimeSDR. When the connection has been established, click on `Modules -> Programming -> Program` and let the process finish.
 
-## Installing UHD and Soapy Libraries, Drivers and Tools
+## Installing UHD and Soapy Libraries
 
 UHD and Soapy are described as follows by Ubuntu's package descriptions:
 
