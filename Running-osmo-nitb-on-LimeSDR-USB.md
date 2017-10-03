@@ -173,5 +173,5 @@ sudo apt-get install osmocom-nitb osmo-bts-trx
 
 We are installing two Osmocom packages:
 
- * **osmocom-nitb** - the "network-in-the-box" packages - contains a full GSM core network (MSC, HLR, SMSC, etc.)
- * **osmo-bts-trx** - Base Station Controller (BSC) that works with the BTS(TRX). The TRX software acts as a Layer 1 device (modem) using the LimeSDR.
+ * **osmocom-nitb** - the "network-in-the-box" packages - contains a full GSM core network (MSC, HLR, SMSC, etc.) and a Base Station Controller (BSC)
+ * **osmo-bts-trx** - Base Transceiver Station (BTS) that works with the osmo-trx TRX software. The TRX software acts as a Layer 1 device (modem) using the LimeSDR.
