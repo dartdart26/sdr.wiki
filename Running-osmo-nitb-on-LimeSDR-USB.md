@@ -217,4 +217,13 @@ We need to configure the **osmo-nitb** and **osmo-bts-trx** components. The foll
 
 The **osmo-nitb** component uses a configuration file with CLI commands that it loads on startup. Options can be changed through a Telnet CLI too, similar to Cisco equipment.
 
-An example configuration file is: [openbsc.cfg](osmo-nitb-limesdr/openbsc.cfg "openbsc.cfg")
+An example configuration file is: https://github.com/dartdart26/sdr/blob/master/osmo-nitb-limesdr/openbsc.cfg
+
+Please note the following lines:
+
+`network country code` - MCC to use for the network (284 for Bulgaria)
+`mobile network code` - MCC to use for the network - please select an unused value for your country
+`band GSM850` - the GSM band to use, please change accordingly
+`arfcn 172` - the ARFCN option selects which channel in the configured band the network is going to use, please see below
+
+In order to select a correct ARFCN value, please use an ARFCN calculator, e.g. : http://niviuk.free.fr/gsm_band.php
