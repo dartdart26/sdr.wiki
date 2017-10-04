@@ -232,3 +232,13 @@ Please note the following lines:
 `arfcn 172` - the ARFCN option selects which channel in the configured band the network is going to use, please see below
 
 In order to select a correct ARFCN value, please use an ARFCN calculator, e.g. : http://niviuk.free.fr/gsm_band.php
+
+## Configuring osmo-bts-trx
+
+The **osmo-bts-trx** component (the BTS) is configured in a similar way to the **osmo-nitb** component. The configuration file is named `osmo-bts-trx.cfg` . An example file: https://github.com/dartdart26/sdr/blob/master/osmo-nitb-limesdr/osmo-bts.cfg
+
+Please note the following lines:
+
+`band GSM850` - please configure the same band as in the `openbsc.cfg` file
+
+`ipa unit-id 1801 0` - please match the `1801` ID with the same ID in `openbsc.cfg` file
