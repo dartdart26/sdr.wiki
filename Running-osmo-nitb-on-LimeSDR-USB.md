@@ -16,6 +16,8 @@ Table of Contents
     * [Installing osmo-nitb](#installing-osmo-nitb)
     * [Compiling osmo-trx](#compiling-osmo-trx)
   * [Configuration](#configuration)
+    * [Configuring osmo-nitb](#configuring-osmo-nitb)
+    * [Configuring osmo-bts-trx](#configuring-osmo-bts-trx)
 
 # Introduction
 
@@ -209,4 +211,8 @@ sudo dpkg -i ./osmo-trx_0.1.9_amd64.deb # change to relevant version
 
 # Configuration
 
-We need to configure the **osmo-nitb** and **osmo-bts-trx** components. The following setup configures the network in the **GSM 850** band. Please be careful when choosing bands - take current commercial networks into consideration in your area as well as local radio frequency allocation (in case the band you choose is reserved for us by another radio system).
+We need to configure the **osmo-nitb** and **osmo-bts-trx** components. The following setup configures the network in the **GSM 850** band as an example. Please be careful when choosing bands - take current commercial networks into consideration in your area as well as local radio frequency allocation (in case the band you choose is reserved for us by another radio system).
+
+## Configuring osmo-nitb
+
+The **osmo-nitb** component uses a configuration file
