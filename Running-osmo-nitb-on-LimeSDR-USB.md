@@ -215,9 +215,9 @@ We need to configure the **osmo-nitb** and **osmo-bts-trx** components. The foll
 
 ## Configuring osmo-nitb
 
-The **osmo-nitb** component uses a configuration file with CLI commands that it loads on startup. Options can be changed through a Telnet CLI too, similar to Cisco equipment.
+The **osmo-nitb** component uses a configuration file with CLI commands that it loads on startup. Options can be changed through a Telnet CLI too, similar to Cisco equipment. The file is named `openbsc.cfg` .
 
-An example configuration file is: https://github.com/dartdart26/sdr/blob/master/osmo-nitb-limesdr/openbsc.cfg
+An example `openbsc.cfg` configuration file: https://github.com/dartdart26/sdr/blob/master/osmo-nitb-limesdr/openbsc.cfg
 
 Please note the following lines:
 
