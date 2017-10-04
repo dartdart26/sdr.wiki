@@ -14,6 +14,7 @@ Table of Contents
     * [Updating to Latest LimeSDR Firmware](#updating-to-latest-limesdr-firmware)
     * [Installing UHD and Soapy Libraries](#installing-uhd-and-soapy-libraries)
     * [Installing osmo-nitb](#installing-osmo-nitb)
+    * [Compiling osmo-trx](#compiling-osmo-trx)
 
 # Introduction
 
@@ -54,8 +55,10 @@ Please install the following packages:
 
 In order to be able to access the LimeSDR-USB over USB without root privileges, please install the following package and then restart the system:
 
-`sudo apt-get install limesuite-udev`
-`sudo reboot`
+```
+sudo apt-get install limesuite-udev
+sudo reboot
+```
 
 ## MyriadRF PPA
 
@@ -175,3 +178,23 @@ We are installing two Osmocom packages:
 
  * **osmocom-nitb** - the "network-in-the-box" packages - contains a full GSM core network (MSC, HLR, SMSC, etc.) and a Base Station Controller (BSC)
  * **osmo-bts-trx** - Base Transceiver Station (BTS) that works with the osmo-trx TRX software. The TRX software acts as a Layer 1 device (modem) using the LimeSDR.
+
+## Compiling osmo-trx
+
+The **osmo-trx** package is the Layer 1 implementation of a BTS TRX (modem). To support LimeSDR, we need to compile the patched version in MyriadRF's github page. To do so:
+
+First, install build dependencies:
+
+```
+sudo apt-get install debhelper libuhd-dev libusb-1.0-0-dev
+```
+
+Next, get code and build:
+
+```
+git clone https://github.com/myriadrf/osmo-trx.git
+cd osmo-trx
+dpkg-buildpackage -uc -us -d
+```
+
+NOTE: The '-d' option to the 'dpkg-buildpackage' command is needed to ignore the `hardening-wrapper` dependency - it is a deprecated package in Ubuntu 17.04 and is provided in another package.
