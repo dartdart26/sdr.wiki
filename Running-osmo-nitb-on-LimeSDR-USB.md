@@ -23,11 +23,13 @@ Table of Contents
 
 # Introduction
 
+NOTE: Prior to actually running the network, please refer to the **CAUTION** note in the `Running` paragraph. Use the tutorial at your own risk!
+
+Now that we are clear on the risks, we can move on! :)
+
 This wiki page describes what I did to run **osmo-nitb (Osmocom Network in the Box)** on a **LimeSDR-USB** board. I used Xubuntu 17.04 running inside a VirtualBox VM. The host box is Xubuntu 16.04 LTS. The setup can be replicated on a host machine.
 
 The **osmo-nitb** project's page is located here: https://osmocom.org/projects/osmonitb/wiki/OsmoNITB
-
-NOTE: Prior to actually running the network, please refer to the *CAUTION* note in the `Running` paragraph.
 
 # Prerequisites
 
