@@ -227,6 +227,8 @@ Please note the following lines:
 
 `band GSM850` - the GSM band to use, please change accordingly
 
+`ip.access unit_id 1801 0` - please note the `1801` value - this ID must match the one configured in the `osmo-bts.cfg` file
+
 `arfcn 172` - the ARFCN option selects which channel in the configured band the network is going to use, please see below
 
 In order to select a correct ARFCN value, please use an ARFCN calculator, e.g. : http://niviuk.free.fr/gsm_band.php
