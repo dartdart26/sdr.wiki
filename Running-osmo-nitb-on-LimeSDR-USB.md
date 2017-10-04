@@ -198,3 +198,10 @@ dpkg-buildpackage -uc -us -d
 ```
 
 NOTE: The '-d' option to the 'dpkg-buildpackage' command is needed to ignore the `hardening-wrapper` dependency - it is a deprecated package in Ubuntu 17.04 and is provided in another package.
+
+Finally, install the compiled deb package:
+
+```
+cd .. # go one directory above osmo-trx
+sudo dpkg -i ./osmo-trx_0.1.9_amd64.deb # change to relevant version
+```
