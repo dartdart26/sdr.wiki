@@ -23,7 +23,7 @@ Table of Contents
 
 # Introduction
 
-NOTE: Prior to actually running the network, please refer to the **CAUTION** note in the `Running` paragraph. Use the tutorial at your own risk!
+**NOTE**: Prior to actually running the network, please refer to the **CAUTION** note in the `Running` paragraph. Use the tutorial at your own risk!
 
 Now that we are clear on the risks, we can move on! :)
 
