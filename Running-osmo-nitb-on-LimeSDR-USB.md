@@ -246,6 +246,8 @@ Please note the following lines:
 
 ## Running the Network
 
+**CAUTION**: Please only run the setup if you have ensured that you will not interfere with production GSM networks or other radio systems operating in your area! If you can't select such bands in your area, either use a Faraday cage or attenuators (hard to do on a mobile phone...) . I am not an expert on RF, but I am thinking that if Osmocom doesn't support MS power control, even if LimeSDR is low power, the MS might not be. Bottom line - please use at your own risk and please try to ensure you will not interfere with other systems.
+
 Now we are finally ready to run the network! Please execute in the given order.
 
 ```
