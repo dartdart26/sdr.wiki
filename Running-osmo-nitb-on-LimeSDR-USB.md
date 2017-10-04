@@ -18,6 +18,7 @@ Table of Contents
   * [Configuration](#configuration)
     * [Configuring osmo-nitb](#configuring-osmo-nitb)
     * [Configuring osmo-bts-trx](#configuring-osmo-bts-trx)
+  * [Running the Network](#running-the-network)
 
 # Introduction
 
@@ -242,3 +243,50 @@ Please note the following lines:
 `band GSM850` - please configure the same band as in the `openbsc.cfg` file
 
 `ipa unit-id 1801 0` - please match the `1801` ID with the same ID in `openbsc.cfg` file
+
+## Running the Network
+
+Now we are finally ready to run the network! Please execute in the given order.
+
+```
+sudo osmo-trx -e # root needed for thread options set by the process
+
+osmo-nitb -c ./openbsc.cfg # change the path to your openbsc.cfg file
+
+osmo-bts-trx -c ./osmo-bts.cfg
+```
+
+Basically, we first start the TRX (modem) - the `osmo-trx` process that communicates via UHD/Soapy to LimeSDR. The expected output looks similar to:
+
+```
+...
+############################################################
+############################################################
+Rx calibration using RSSI INTERNAL ON BOARD loopback
+Rx ch.A @  833 MHz, BW: 5 MHz, RF input: LNAL, PGA: 12, LNA: 9, TIA: 1
+Rx calibration: using cached values
+Rx calibration values found in cache:
+   | DC  | GAIN | PHASE
+---+-----+------+------
+I: |   0 | 2047 | 0
+Q: |   0 | 2047 |
+############################################################
+Rx: 3.265 MB/s
+Tx: 3.199 MB/s
+Rx: 3.265 MB/s
+Tx: 3.265 MB/s
+Rx: 3.265 MB/s
+Tx: 3.269 MB/s
+Rx: 3.265 MB/s
+Tx: 3.260 MB/s
+Rx: 3.265 MB/s
+Tx: 3.265 MB/s
+Rx: 3.265 MB/s
+Tx: 3.269 MB/s
+...
+```
+
+Then, we can start the core network (including BSC) by executing `osmo-nitb` and providing the config file.
+
+Finally, we can start the BTS process - `osmo-bts-trx` and providing the config file.
+
