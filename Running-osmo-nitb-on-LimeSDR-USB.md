@@ -222,8 +222,11 @@ An example configuration file is: https://github.com/dartdart26/sdr/blob/master/
 Please note the following lines:
 
 `network country code` - MCC to use for the network (284 for Bulgaria)
+
 `mobile network code` - MCC to use for the network - please select an unused value for your country
+
 `band GSM850` - the GSM band to use, please change accordingly
+
 `arfcn 172` - the ARFCN option selects which channel in the configured band the network is going to use, please see below
 
 In order to select a correct ARFCN value, please use an ARFCN calculator, e.g. : http://niviuk.free.fr/gsm_band.php
