@@ -19,12 +19,15 @@ Table of Contents
     * [Configuring osmo-nitb](#configuring-osmo-nitb)
     * [Configuring osmo-bts-trx](#configuring-osmo-bts-trx)
   * [Running the Network](#running-the-network)
+  * [Hints](#hints)
 
 # Introduction
 
 This wiki page describes what I did to run **osmo-nitb (Osmocom Network in the Box)** on a **LimeSDR-USB** board. I used Xubuntu 17.04 running inside a VirtualBox VM. The host box is Xubuntu 16.04 LTS. The setup can be replicated on a host machine.
 
 The **osmo-nitb** project's page is located here: https://osmocom.org/projects/osmonitb/wiki/OsmoNITB
+
+NOTE: Prior to actually running the network, please refer to the *CAUTION* note in the `Running` paragraph.
 
 # Prerequisites
 
@@ -292,3 +295,8 @@ Then, we can start the core network (including BSC) by executing `osmo-nitb` and
 
 Finally, we can start the BTS process - `osmo-bts-trx` and providing the config file.
 
+Once the 3 processes are running, please select `2G only` or similar on your mobile and search for networks. Hopefully, you will see the network and you can now try to attach to it.
+
+# Hints
+
+When attached to the network, you can use the the ***#100#** USSD code to request your MSISDN (telephone number). Then, you can try calling other phones on the network or sending SMS messages to them.
