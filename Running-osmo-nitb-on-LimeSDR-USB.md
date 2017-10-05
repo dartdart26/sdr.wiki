@@ -5,7 +5,7 @@ Table of Contents
   * [Prerequisites](#prerequisites)
     * [Linux Users](#linux-users)
     * [USB 3.0 Connection to LimeSDR-USB](#usb-30-connection-to-limesdr-usb)
-    * [No Usage of Lime Snaps](#no-usage-of-lime-snaps)
+    * [Usage of MyriadRF PPAs](#usage-of-myriadrf-ppas)
     * [VirtualBox USB 3.0 Support](#virtualbox-usb-30-support)
   * [Installation](#installation)
     * [Common Packages](#common-packages)
@@ -41,9 +41,9 @@ The procedures are executed via a non-root user. If root privileges are required
 
 I have tested the setup via the USB 3.0 connection to LimeSDR-USB. Cannot confirm if it works with USB 2.0 .
 
-## No Usage of Lime Snaps
+## Usage of MyriadRF PPAs
 
-Please DO NOT use Lime Snap packages - it will lead to version mismatches and general issues. Only use the packages described in this wiki page. Please run the procedures in this wiki page on a clean system (no other Lime/UHD/Soapy/GNURadio/Osmocom stuff has been installed).
+Please use MyriardRF's PPA (described later) and not Lime Snap packages. Please run the procedures in this wiki page on a clean system (no other Lime/UHD/Soapy/GNURadio/Osmocom stuff has been installed).
 
 ## VirtualBox USB 3.0 Support
 
