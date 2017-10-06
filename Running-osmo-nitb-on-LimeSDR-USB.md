@@ -227,7 +227,7 @@ An example `openbsc.cfg` configuration file: https://github.com/dartdart26/sdr/b
 
 Please note the following lines:
 
-`network country code` - MCC to use for the network (284 for Bulgaria)
+`network country code` - MCC to use for the network (e.g. 284 for Bulgaria)
 
 `mobile network code` - MCC to use for the network - please select an unused value for your country
 
