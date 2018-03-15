@@ -47,7 +47,7 @@ Please use MyriardRF's PPA (described later) and not Lime Snap packages. Please 
 
 ## VirtualBox USB 3.0 Support
 
-If you plan to run the setup in a VirtualBox machine (as I did), please install the **VirtualBox Extension Pack** on your host as described here:
+If you plan to run this setup in a VirtualBox machine (as I did), please install the **VirtualBox Extension Pack** on your host as described here:
 https://www.virtualbox.org/wiki/Downloads
 
 # Installation
